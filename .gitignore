@@ -1,0 +1,26 @@
+# Unreal generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+
+# Plugin generated files
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE and build artifacts
+*.VC.db
+*.VC.opendb
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.log
+
+# Keep project and source files
+!*.uproject
+!Source/**
+!Plugins/**/Source/**
+!Plugins/**/*.uplugin
